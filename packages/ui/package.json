@@ -25,7 +25,7 @@
     "cmdk": "^0.2.0",
     "lucide-react": "0.307.0",
     "tailwind-merge": "^2.2.0",
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
     "@tanstack/react-table": "^8.10.7",
